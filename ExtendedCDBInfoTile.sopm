@@ -12,6 +12,7 @@
         <File Permission="660" Location="Kernel/Config/Files/XML/ExtendedCDBInfoTile.xml" />
         <File Permission="660" Location="Kernel/Language/de_ExtendedCDBInfoTile.pm" />
         <File Permission="660" Location="Kernel/Language/hu_ExtendedCDBInfoTile.pm" />
+        <File Permission="660" Location="Kernel/Language/ja_ExtendedCDBInfoTile.pm"/>
         <File Permission="660" Location="Kernel/Modules/AdminCustomerDashboardInfoTile.pm" />
         <File Permission="660" Location="Kernel/Modules/CustomerDashboardContent.pm" />
         <File Permission="660" Location="Kernel/Output/HTML/CustomerDashboard/InfoTile.pm" />
